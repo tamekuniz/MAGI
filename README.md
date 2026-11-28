@@ -76,6 +76,17 @@ mkdir -p ~/.agents/skills && cp -R skills/magi ~/.agents/skills/magi
 
 Codex reads user-level skills from `~/.agents/skills` (a repo-local `.agents/skills` also works for per-project use).
 
+### Antigravity (App / IDE / CLI)
+
+Register the native plugin in `antigravity/` via symlink:
+
+```bash
+mkdir -p ~/.gemini/config/plugins
+ln -s /path/to/MAGI/antigravity ~/.gemini/config/plugins/magi
+```
+
+See [antigravity/README.md](antigravity/README.md) for details.
+
 ## Usage
 
 Trigger it with any of:
