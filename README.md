@@ -6,6 +6,8 @@ A skill for Claude Code and Codex that hones a prompt, themed on the **MAGI** of
 
 **Hybrid mode (Real MELCHIOR):** off by default. When the user explicitly asks for it ("hybrid" / "Real MELCHIOR"), the MELCHIOR seat is no longer role-played by the host — OpenAI's Codex is invoked headlessly and its verbatim reply becomes MELCHIOR's voice, putting a genuinely independent second mind on the logic seat. Since the point is a *different vendor* from the host, it is not recommended when Codex itself is the host. See the 混成モード section in the skill for the invocation contract.
 
+**Gemini / Dots seats:** say "CASPER on Gemini" or "BALTHASAR on Dots" to hand that seat to Google Gemini (`gemini.google.com`) or OpenAI Dots (`chatgpt.com/dots`). Both are reached through the host's browser tools, so sign in first in the browser the host controls (and, for Dots, create your dot). If no reply can be obtained, the seat is marked absent and the deliberation stops with the reason; the host never fills in for it. Gemini is a separate product from Antigravity with its own quota; `agy` is never used as a substitute.
+
 ## How it works
 
 There is no external moderator. The three are not critics but **authors** — they write the proposals, sharpen each other, and merge the result themselves.
